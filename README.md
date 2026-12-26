@@ -12,10 +12,11 @@
 - IT support: troubleshooting, ticketing, customer service
 
 ## Experience
-- Sales Associate at Walking On a Cloud — customer service, POS systems, problem-solving under pressure
+- **Sales Associate at Walking On a Cloud** (Niagara Outlet Collection) — Aug 2024 to present
+  - Customer service, POS systems, problem-solving under pressure
 
 ## Currently
 - 📚 Starting my Network Administration & Cybersecurity program (Jan 2027)
 - 🔍 Open to IT support, service desk, and junior cybersecurity opportunities
 
-📫 Reach me: luischarlest1@gmail.com
+📬 Reach me: luischarlest1@gmail.com
