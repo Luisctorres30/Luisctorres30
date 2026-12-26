@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Luis Charles Torres Ramirez 👋
 
-<!--
-**Luisctorres30/Luisctorres30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Systems Technology student at **Mohawk College** — Network Administration & Cybersecurity
+🛡️ Aspiring **SOC Analyst** | IT Support | Service Desk
+📍 St. Catharines, Ontario, Canada — open to roles in the Niagara region, Hamilton, and remote
+🌎 Bilingual: Spanish (native) & English (professional)
 
-Here are some ideas to get you started:
+## What I'm learning
+- Networking fundamentals: TCP/IP, DNS, DHCP, VLANs, routing & switching
+- Cybersecurity basics: threat detection, log analysis, incident response fundamentals
+- Systems administration: Windows & Linux
+- IT support: troubleshooting, ticketing, customer service
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+- Sales Associate at Walking On a Cloud — customer service, POS systems, problem-solving under pressure
+
+## Currently
+- 📚 Starting my Network Administration & Cybersecurity program (Jan 2027)
+- 🔍 Open to IT support, service desk, and junior cybersecurity opportunities
+
+📫 Reach me: luischarlest1@gmail.com
