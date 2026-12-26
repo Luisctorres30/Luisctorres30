@@ -16,7 +16,7 @@
   - Customer service, POS systems, problem-solving under pressure
 
 ## Currently
-- 📚 Starting my Network Administration & Cybersecurity program (Jan 2027)
+- 📚 4th-semester Network Administration & Cybersecurity student at Mohawk College
 - 🔍 Open to IT support, service desk, and junior cybersecurity opportunities
 
 📬 Reach me: luischarlest1@gmail.com
